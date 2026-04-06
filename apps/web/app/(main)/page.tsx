@@ -1,3 +1,9 @@
+import { Header } from "@/components/header"
+
 export default function Page() {
-  return <main />
+  return (
+    <main className="relative min-h-screen">
+      <Header />
+    </main>
+  )
 }
