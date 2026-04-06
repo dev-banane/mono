@@ -427,12 +427,27 @@ function DemoSidebar() {
             ⌘K
           </kbd>
         </div>
-        <div className="flex items-center gap-2 rounded-[4px] bg-primary px-2 py-1.5 text-primary-foreground ring-1 ring-primary-foreground/10">
-          <PenNib size={15} weight="fill" />
-          <span className="text-[13px]">New</span>
-          <kbd className="ml-auto rounded-[3px] border border-primary-foreground/15 px-1 py-px font-mono text-[10px] text-primary-foreground/50">
-            C
-          </kbd>
+        <div
+          className="rounded-[4px] p-px"
+          style={{
+            background: "linear-gradient(to bottom, var(--header-cta-border-top), var(--header-cta-border-bottom))",
+            boxShadow: "var(--header-cta-shadow)",
+          }}
+        >
+          <div
+            className="flex items-center gap-2 rounded-[3px] px-2 py-1.5"
+            style={{
+              background: "linear-gradient(to bottom, var(--header-cta-bg-top), var(--header-cta-bg-bottom))",
+              color: "var(--header-cta-fg)",
+              boxShadow: "var(--header-cta-highlight)",
+            }}
+          >
+            <PenNib size={15} weight="fill" />
+            <span className="text-[13px]">New</span>
+            <kbd className="ml-auto rounded-[3px] border border-current/15 px-1 py-px font-mono text-[10px] opacity-50">
+              C
+            </kbd>
+          </div>
         </div>
       </div>
 
