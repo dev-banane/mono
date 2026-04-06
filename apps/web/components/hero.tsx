@@ -115,7 +115,6 @@ export function Hero() {
                 background:
                   "linear-gradient(to bottom, var(--header-cta-bg-top), var(--header-cta-bg-bottom))",
                 color: "var(--header-cta-fg)",
-                boxShadow: "var(--header-cta-highlight)",
               }}
             >
               Get started
