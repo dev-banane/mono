@@ -49,6 +49,12 @@
     --header-pill-bg-top: #FFFFFF;
     --header-pill-bg-bottom: #F0F0F0;
     --header-pill-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+    --header-cta-border-top: rgba(255, 255, 255, 0.18);
+    --header-cta-border-bottom: rgba(0, 0, 0, 0.25);
+    --header-cta-bg-top: #333435;
+    --header-cta-bg-bottom: #252728;
+    --header-cta-fg: #FCFCFC;
+    --header-cta-shadow: 0 1px 2px rgba(0, 0, 0, 0.15), 0 0 0 0.5px rgba(0, 0, 0, 0.08);
 }
 
 .dark {
@@ -92,6 +98,12 @@
     --header-pill-bg-top: #2C2C2C;
     --header-pill-bg-bottom: #222222;
     --header-pill-shadow: 0 1px 3px rgba(0, 0, 0, 0.2), 0 1px 2px rgba(0, 0, 0, 0.15);
+    --header-cta-border-top: rgba(255, 255, 255, 0.95);
+    --header-cta-border-bottom: rgba(255, 255, 255, 0.55);
+    --header-cta-bg-top: #FFFFFF;
+    --header-cta-bg-bottom: #E8E8E5;
+    --header-cta-fg: #141414;
+    --header-cta-shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 0 0 0.5px rgba(255, 255, 255, 0.06);
 }
 
 @theme inline {
